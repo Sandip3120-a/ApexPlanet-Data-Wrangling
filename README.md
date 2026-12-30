@@ -1,9 +1,15 @@
 # ApexPlanet – Data Immersion & Wrangling
 
-## Project Overview
+**ApexPlanet Data Analytics Internship | Task 1**
+
+## 1. Project Overview
+
 This project focuses on understanding, assessing, cleaning, and transforming a sales dataset using Python and Pandas as part of the ApexPlanet Data Analytics Internship.
 
-## Objectives
+The objective is to convert raw sales data into a clean, structured, and analysis-ready dataset.
+
+## 2. Project Objectives
+
 - Understand the structure and characteristics of the dataset.
 - Create a data dictionary.
 - Identify missing values, duplicates, inconsistencies, and outliers.
@@ -11,7 +17,8 @@ This project focuses on understanding, assessing, cleaning, and transforming a s
 - Perform feature engineering.
 - Generate an analysis-ready dataset.
 
-## Tools & Technologies
+## 3. Tools & Technologies
+
 - Python
 - Google Colab
 - Pandas
@@ -19,21 +26,33 @@ This project focuses on understanding, assessing, cleaning, and transforming a s
 - Microsoft Excel
 - GitHub
 
-## Dataset Description
+## 4. Dataset Description
+
 The dataset contains 1,000 sales transaction records and includes customer details, order information, product categories, quantities, unit prices, and total sales.
 
-## Data Quality Assessment
-The initial assessment identified:
-- 33 missing values.
-- 0 exact duplicate rows.
-- 9 records associated with repeated Order IDs.
-- 52 customer name inconsistencies.
-- 50 customer age inconsistencies.
-- 34 customer gender inconsistencies.
-- 19 total sales outliers.
-- 0 incorrect sales calculations.
+**Original dataset columns:** 12
 
-## Data Cleaning & Transformation
+**Final dataset columns:** 16
+
+## 5. Data Quality Assessment
+
+The initial assessment identified the following issues:
+
+| Quality Check | Issue Count |
+|---|---:|
+| Missing Values | 33 |
+| Exact Duplicate Rows | 0 |
+| Duplicate Order ID Records | 9 |
+| Customer Name Inconsistencies | 52 |
+| Customer Age Inconsistencies | 50 |
+| Customer Gender Inconsistencies | 34 |
+| Total Sales Outliers | 19 |
+| Incorrect Sales Calculations | 0 |
+
+## 6. Data Cleaning & Transformation
+
+The following operations were performed using Python and Pandas:
+
 - Handled missing Age values using median imputation.
 - Replaced missing City values with "Unknown".
 - Removed exact duplicate rows.
@@ -41,25 +60,68 @@ The initial assessment identified:
 - Standardized text columns.
 - Converted numeric columns into appropriate data types.
 - Validated sales calculations.
-- Created Order_Year, Order_Month, Order_Month_Name, and Order_Quarter.
+- Created new features using feature engineering.
 
-Repeated Order IDs were retained for further investigation rather than automatically deleted.
+### Feature Engineering
 
-## Final Dataset Results
-- Total records: 1,000
-- Total columns: 16
-- Missing values: 0
-- Exact duplicate rows: 0
-- Repeated Order IDs: 8 occurrences beyond the first
+Four new columns were created:
 
-## Deliverables
-- Original sales dataset
-- Data dictionary
-- Data quality report
-- Python data cleaning script
-- Cleaned CSV dataset
+1. `Order_Year` – Extracted year from the order date.
+2. `Order_Month` – Extracted month number.
+3. `Order_Month_Name` – Extracted month name.
+4. `Order_Quarter` – Extracted quarterly information.
 
-## Author
-Sandip Patil
+**Note:** Repeated Order IDs were retained for further investigation rather than automatically deleted. Identified sales outliers were also retained for further analysis.
 
-**Project:** ApexPlanet Data Analytics Internship – Task 1
+## 7. Final Dataset Results
+
+| Metric | Final Result |
+|---|---:|
+| Total Records | 1,000 |
+| Total Columns | 16 |
+| Missing Values | 0 |
+| Exact Duplicate Rows | 0 |
+| Repeated Order ID Occurrences | 8 |
+
+The final dataset was successfully cleaned, transformed, validated, and exported into CSV format.
+
+## 8. Repository Structure
+
+```text
+ApexPlanet-Data-Wrangling/
+│
+├── Dataset/
+│   ├── Original_Dataset.xlsx
+│   └── Cleaned_Dataset.csv
+│
+├── Documentation/
+│   ├── Data_Dictionary.xlsx
+│   └── Data_Quality_Report.xlsx
+│
+├── Python/
+│   └── data_cleaning.py
+│
+└── README.md
+```
+
+## 9. Project Deliverables
+
+- Original sales dataset.
+- Data dictionary documenting dataset variables.
+- Data quality assessment report.
+- Python data cleaning and transformation script.
+- Final cleaned and analysis-ready CSV dataset.
+
+## 10. Project Outcome
+
+Successfully completed the Data Immersion & Wrangling process using Python and Pandas.
+
+The project provided practical experience in data exploration, data quality assessment, missing-value treatment, duplicate handling, data standardization, feature engineering, and dataset validation.
+
+## 11. Author
+
+**Sandip Patil**
+
+ApexPlanet Data Analytics Internship – Task 1
+
+**GitHub:** [ApexPlanet Data Wrangling Repository](https://github.com/Sandip3120-a/ApexPlanet-Data-Wrangling)
